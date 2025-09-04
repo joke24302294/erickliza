@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fresh Chicken Sale</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f8f9fa;
+      color: #333;
+    }
+    header {
+      background: #ffcc00;
+      padding: 20px;
+      text-align: center;
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+    .container {
+      width: 95%;
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px;
+    }
+    .intro {
+      background: #fff;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      margin-bottom: 20px;
+      text-align: center;
+    }
+    .intro p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+    }
+    .gallery img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+    .price {
+      text-align: center;
+      font-size: 2rem;
+      font-weight: bold;
+      color: #d32f2f;
+      margin: 20px 0;
+    }
+    .order {
+      text-align: center;
+      margin-top: 20px;
+    }
+    .order a {
+      display: inline-block;
+      margin: 10px;
+      padding: 14px 24px;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: bold;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .whatsapp {
+      background: #25d366;
+      color: white;
+    }
+    .whatsapp:hover {
+      background: #1ebd5c;
+    }
+    .call {
+      background: #007bff;
+      color: white;
+    }
+    .call:hover {
+      background: #0062cc;
+    }
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 30px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+<header>🐔 Fresh Local Chicken for Sale 🐔</header>
+
+<div class="container">
+  <div class="intro">
+    <p>Thank you all for your orders! Today's deliveries have been completed.</p>
+    <p>If anyone would like to enjoy this Jubilee Festival with some fresh <b>Abus</b>, we have big, fresh, and juicy local chickens available for only <b>K40</b>. We also provide cleaning and delivery to <b>Eriku</b> or the <b>Market</b>. Place your order now!</p>
+  </div>
+
+  <div class="gallery">
+    <img src="unclean.png" alt="Chicken on Sale">
+    <img src="clean.png" alt="Chicken Farm">
+    <img src="price.png" alt="Prepared Chicken">
+  </div>
+
+  <div class="price">Price: K40 per chicken</div>
+
+  <div class="order">
+    <!-- WhatsApp order button -->
+    <a class="whatsapp" href="https://wa.me/67571736555?text=Hi!%20I%20would%20like%20to%20order%20fresh%20Abus%20chicken%20for%20K40." target="_blank">📲 Order via WhatsApp</a>
+
+    <!-- Call now button -->
+    <a class="call" href="tel:+67571736555">📞 Call Now</a>
+  </div>
+</div>
+
+<footer>
+  📞 Contact: 7173 6555 | Fresh & Juicy Local Chicken | Delivery to Eriku & Market
+</footer>
+
+</body>
+</html>
